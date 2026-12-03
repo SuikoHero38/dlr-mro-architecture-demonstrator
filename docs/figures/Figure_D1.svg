@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 766" width="1100" height="766">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435264"/></marker></defs>
+<rect x="35" y="14" width="480" height="48" rx="9" fill="#E5E7EB" stroke="none" stroke-width="1.5"/>
+<text x="275" y="38" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">BEFORE — Direct execution</text>
+<rect x="585" y="14" width="480" height="48" rx="9" fill="#E5E7EB" stroke="none" stroke-width="1.5"/>
+<text x="825" y="38" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">AFTER — Proposed architecture</text>
+<rect x="65" y="85" width="420" height="68" rx="9" fill="#F7E4D8" stroke="#DE8A59" stroke-width="1.5"/>
+<text x="275" y="108" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Experiment script</text>
+<text x="275" y="134" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Edit source to change fixed parameters</text>
+<rect x="615" y="85" width="420" height="68" rx="9" fill="#C8E4F3" stroke="#457592" stroke-width="1.5"/>
+<text x="825" y="108" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Experiment configuration (F1)</text>
+<text x="825" y="134" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">External JSON configuration</text>
+<path d="M275 153 L275 347" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M825 153 L825 176" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="615" y="178" width="420" height="68" rx="9" fill="#DEF1D3" stroke="#7FB460" stroke-width="1.5"/>
+<text x="825" y="202" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Registry, orchestration &amp; validation</text>
+<text x="825" y="229" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">F2, F4, F6</text>
+<path d="M825 246 L825 267" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="615" y="269" width="420" height="56" rx="9" fill="#DEF1D3" stroke="#7FB460" stroke-width="1.5"/>
+<text x="825" y="297" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Model adapter (F3)</text>
+<path d="M825 325 L825 347" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="349" width="420" height="76" rx="9" fill="#C8E4F3" stroke="#457592" stroke-width="1.5"/>
+<text x="275" y="377" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Original MOCA 1.0.4</text>
+<text x="275" y="403" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Monte Carlo LCA · unchanged</text>
+<path d="M275 425 L275 453" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="615" y="349" width="420" height="76" rx="9" fill="#C8E4F3" stroke="#457592" stroke-width="1.5"/>
+<text x="825" y="377" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Original MOCA 1.0.4</text>
+<text x="825" y="403" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Monte Carlo LCA · unchanged</text>
+<path d="M825 425 L825 453" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="455" width="420" height="55" rx="9" fill="#C8E4F3" stroke="#457592" stroke-width="1.5"/>
+<text x="275" y="482" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Baseline results</text>
+<rect x="615" y="455" width="420" height="55" rx="9" fill="#C8E4F3" stroke="#457592" stroke-width="1.5"/>
+<text x="825" y="482" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Proposed results</text>
+<path d="M275 510 L275 530 L410 530 L410 550" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M825 510 L825 530 L690 530 L690 550" fill="none" stroke="#435264" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="120" y="552" width="860" height="108" rx="9" fill="#DEF1D3" stroke="#7FB460" stroke-width="1.5"/>
+<text x="550" y="578" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Common evidence recording and paired comparison (F7)</text>
+<text x="550" y="606" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Same source, dataset, method, seed and iteration count per pair</text>
+<text x="550" y="634" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Numerical consistency and architectural evaluation measures</text>
+<rect x="65" y="682" width="470" height="31" rx="6" fill="#C8E4F3" stroke="#457592" stroke-width="1.5"/>
+<text x="300" y="697.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Existing software / component</text>
+<rect x="565" y="682" width="470" height="31" rx="6" fill="#DEF1D3" stroke="#7FB460" stroke-width="1.5"/>
+<text x="800" y="697.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Reusable mechanism</text>
+<rect x="65" y="721" width="470" height="31" rx="6" fill="#F7E4D8" stroke="#DE8A59" stroke-width="1.5"/>
+<text x="300" y="736.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">Modified part (should change)</text>
+<rect x="565" y="721" width="470" height="31" rx="6" fill="#ECD0EC" stroke="#A556A2" stroke-width="1.5"/>
+<text x="800" y="736.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#14283D" text-anchor="middle" dominant-baseline="middle">New model / data source (not used here)</text>
+</svg>
