@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.runs/
+results/
+brightway-test*/
+brightway-data-path.txt
+.DS_Store
+.env
