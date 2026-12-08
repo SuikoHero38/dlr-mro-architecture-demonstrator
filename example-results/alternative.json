@@ -1,0 +1,44 @@
+{
+  "configuration": {
+    "source": "data/alternative.csv",
+    "threshold": 0.8,
+    "iterations": 10
+  },
+  "input": {
+    "initial_health": "0.85",
+    "cycles": "100",
+    "replacement_emissions_kg": "20"
+  },
+  "source_sha256": "275f254fab3d521af4409a913882207d11193bcd0a89b2c044be22beec705a81",
+  "components": {
+    "A": {
+      "name": "MOCA",
+      "version": "1.0.4",
+      "adapter": "adapters.moca.run_moca",
+      "output": "kg CO2-eq"
+    },
+    "B": {
+      "name": "System Health Index Framework",
+      "version": "55312c256051565a7bd585e6bcd55be5e2518c01",
+      "adapter": "adapters.health.run_health",
+      "output": "dimensionless health index"
+    }
+  },
+  "health_index": 0.7499999999999999,
+  "replacement": true,
+  "replacement_impact_kg_CO2e": 20.0,
+  "scores": [
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0
+  ],
+  "timestamp_utc": "2026-12-08T00:30:53.084230+00:00",
+  "elapsed_seconds": 0.042385154000157854
+}

@@ -1,0 +1,17 @@
+{
+  "model": "moca",
+  "project": "moca_test_project",
+  "database": "foreground",
+  "activity": "fg_activity_0",
+  "amount": 1,
+  "demand_unit": "kg",
+  "method": [
+    "EF v3.1 EN15804",
+    "climate change",
+    "global warming potential (GWP100)"
+  ],
+  "impact_unit": "kg CO2-Eq",
+  "iterations": 200,
+  "seed": 42,
+  "run_parallel": false
+}

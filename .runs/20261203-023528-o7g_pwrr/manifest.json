@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "dataset_kind": "upstream-test-project",
+  "interpreter": "/Library/Frameworks/Python.framework/Versions/3.10/bin/python3",
+  "native_setup": "/Users/argiantorahartomo/Downloads/moca_uncertainty_lca-main/tests/create_test_project.py",
+  "data_directory": "/Users/argiantorahartomo/Downloads/dlr-mro-architecture-demonstrator/.runs/20261203-023528-o7g_pwrr/brightway",
+  "stages": [
+    {
+      "name": "storage_guard",
+      "exit_code": 0,
+      "wall_seconds": 2.1198128750547767
+    },
+    {
+      "name": "native_import",
+      "exit_code": 0,
+      "wall_seconds": 1.5172318330733106
+    },
+    {
+      "name": "native_dataset",
+      "exit_code": 0,
+      "wall_seconds": 20.189048416912556
+    },
+    {
+      "name": "prepare",
+      "exit_code": 0,
+      "wall_seconds": 1.6926845830166712
+    },
+    {
+      "name": "before",
+      "exit_code": 0,
+      "wall_seconds": 2.1863195420010015
+    },
+    {
+      "name": "after",
+      "exit_code": 0,
+      "wall_seconds": 1.886298125027679
+    },
+    {
+      "name": "comparison",
+      "exit_code": 0,
+      "wall_seconds": 0.0750129580264911
+    },
+    {
+      "name": "validation",
+      "exit_code": 0,
+      "wall_seconds": 1.5649400829570368
+    },
+    {
+      "name": "before_200",
+      "exit_code": 0,
+      "wall_seconds": 2.174147833022289
+    },
+    {
+      "name": "after_200",
+      "exit_code": 0,
+      "wall_seconds": 2.1429196670651436
+    },
+    {
+      "name": "comparison_200",
+      "exit_code": 0,
+      "wall_seconds": 0.07112833298742771
+    },
+    {
+      "name": "before_repeat",
+      "exit_code": 0,
+      "wall_seconds": 1.9006879999069497
+    },
+    {
+      "name": "after_repeat",
+      "exit_code": 0,
+      "wall_seconds": 1.9705737499753013
+    },
+    {
+      "name": "environment",
+      "exit_code": 0,
+      "wall_seconds": 0.4323492910480127
+    }
+  ],
+  "upstream_scientific_sha256": "27d3d6b894bf86b2ca877234907bdb7d8365167934571a5ba7475def262ec3d7",
+  "upstream_generator_sha256": "fd8083c1de5eda38c9aee391f00cdcb520a13b685a9eb6484d7a3cde22fee64b",
+  "upstream_git_commit": null
+}

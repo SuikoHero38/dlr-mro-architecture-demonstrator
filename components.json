@@ -1,0 +1,4 @@
+{
+  "A": {"name": "MOCA", "version": "1.0.4", "adapter": "adapters.moca.run_moca", "output": "kg CO2-eq"},
+  "B": {"name": "System Health Index Framework", "version": "55312c256051565a7bd585e6bcd55be5e2518c01", "adapter": "adapters.health.run_health", "output": "dimensionless health index"}
+}

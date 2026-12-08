@@ -1,9 +1,22 @@
-.venv/
+# Old source code
+/old code/
+
+# Python environment
+.venv*/
+venv/
 __pycache__/
-*.pyc
-.runs/
+*.py[cod]
+.pytest_cache/
+
+# Generated results
 results/
-brightway-test*/
-brightway-data-path.txt
-.DS_Store
+*.log
+
+# Credentials
 .env
+.env.*
+
+# macOS and IDE
+.DS_Store
+.vscode/
+.idea/
